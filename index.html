@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Assignment</title>
+
+  <!-- Bootstrap CDN -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+
+    <button 
+      class="navbar-toggler" 
+      type="button" 
+      data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN CONTAINER -->
+<div class="container my-5">
+
+  <!-- FORM SECTION -->
+  <h2 class="mb-4">Registration Form</h2>
+
+  <form class="row g-3">
+
+    <!-- First + Last Name side-by-side -->
+    <div class="col-md-6">
+      <label class="form-label">First Name</label>
+      <input type="text" class="form-control" required>
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label">Last Name</label>
+      <input type="text" class="form-control" required>
+    </div>
+
+    <!-- Email -->
+    <div class="col-12">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control is-invalid" required>
+    </div>
+
+    <!-- Password -->
+    <div class="col-12">
+      <label class="form-label">Password</label>
+      <input type="password" class="form-control is-invalid" required>
+    </div>
+
+    <!-- Checkbox -->
+    <div class="col-12">
+      <div class="form-check">
+        <input class="form-check-input" type="checkbox" required>
+        <label class="form-check-label">I agree to the terms</label>
+      </div>
+    </div>
+
+    <!-- Submit -->
+    <div class="col-12">
+      <button class="btn btn-success w-100">Submit</button>
+    </div>
+
+  </form>
+
+  <!-- TABLE SECTION -->
+  <h2 class="mt-5 mb-3">User Data</h2>
+
+  <div class="table-responsive">
+    <table class="table table-striped table-hover">
+      <thead class="table-dark">
+        <tr>
+          <th>#</th>
+          <th>First</th>
+          <th>Last</th>
+          <th>Email</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Robert</td>
+          <td>Jones</td>
+          <td>rjones@example.com</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Elaine</td>
+          <td>Lee</td>
+          <td>elee@example.com</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Ashley</td>
+          <td>Brown</td>
+          <td>abrown@example.com</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- IMAGE SECTION -->
+  <h2 class="mt-5 mb-3">Images</h2>
+
+  <div class="container-fluid p-0">
+    <img 
+      src="https://picsum.photos/1200/300" 
+      class="img-fluid w-100" 
+      alt="Main Image"
+    >
+  </div>
+
+  <div class="text-center mt-3">
+    <img 
+      src="https://picsum.photos/200" 
+      class="rounded-circle" 
+      alt="Circle Image"
+    >
+  </div>
+
+  <!-- BUTTON UTILITIES -->
+  <div class="mt-4 text-center">
+    <button class="btn btn-primary">Always Visible Button</button>
+
+    <button class="btn btn-warning d-none d-md-inline-block">
+      Hidden on Small Screens
+    </button>
+  </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script 
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
